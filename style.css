@@ -26,6 +26,11 @@ ol {
     border: 2px solid black;
 }
 
+.description {
+    width: 50em;
+    margin: 0 auto;
+}
+
 .ingredients,
 .short-steps {
     width: 35em;
