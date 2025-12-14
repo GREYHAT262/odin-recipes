@@ -39,3 +39,8 @@ ol {
 .steps {
     width: 60em;
 }
+
+.steps li,
+.short-steps li {
+    margin: 10px;
+}
