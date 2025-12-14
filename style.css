@@ -21,6 +21,9 @@ ol {
 
 .recipe-list {
     width: 20em;
+    background-color: white;
+    padding: 20px;
+    border: 2px solid black;
 }
 
 .ingredients,
