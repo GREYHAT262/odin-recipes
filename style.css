@@ -16,4 +16,18 @@ ul,
 ol {
     list-style-position: inside;
     text-align: left;
+    margin: 0 auto;
+}
+
+.recipe-list {
+    width: 20em;
+}
+
+.ingredients,
+.short-steps {
+    width: 35em;
+}
+
+.steps {
+    width: 80em;
 }
