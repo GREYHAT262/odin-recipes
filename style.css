@@ -11,3 +11,8 @@ body {
 h1 {
     font-size: 50px;
 }
+
+ul,
+ol {
+    list-style-position: inside;
+}
